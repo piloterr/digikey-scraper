@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [DigiKey Product API](#digikey-product-api) | `/v2/digikey/product` | 2 | Get a DigiKey product page |
-| [DigiKey Search API](#digikey-search-api) | `/v2/digikey/search` | 2 | Search DigiKey country sites by keyword or result/filter URL. Returns category branches or product listings with pagination via browser rendering. |
+| [DigiKey Product API](#digikey-product-api) | `/v2/digikey/product` | 200 | Get a DigiKey product page |
+| [DigiKey Search API](#digikey-search-api) | `/v2/digikey/search` | 200 | Search DigiKey country sites by keyword or result/filter URL. Returns category branches or product listings with pagination via browser rendering. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Get a DigiKey product page: part numbers, manufacturer, price tiers, stock, images, datasheet and specs via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/digikey/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/digikey/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -215,7 +215,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search DigiKey country sites by keyword or result/filter URL. Returns category branches or product listings with pagination via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/digikey/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/digikey/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -382,7 +382,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/digikey/product` **2**, `/v2/digikey/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/digikey/product` **200**, `/v2/digikey/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the DigiKey API return?
 
