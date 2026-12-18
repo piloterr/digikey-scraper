@@ -8,15 +8,15 @@
 
 The **Piloterr DigiKey Scraper API** lets you extract public data from DigiKey as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **DigiKey Product API** — Get a DigiKey product page: part numbers, manufacturer, price tiers, stock, images, datasheet and specs via browser rendering.
-- **DigiKey Search API** — Search DigiKey country sites by keyword or result/filter URL.
+- **DigiKey Product API** — DigiKey product API: get a DigiKey product page with part numbers, manufacturer, price tiers, stock, images, datasheet and specifications.
+- **DigiKey Search API** — DigiKey search API: search DigiKey sites in over 40 countries by keyword or filter URL, with category branches or product listings and pagination.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [DigiKey Product API](#digikey-product-api) | `/v2/digikey/product` | 200 | Get a DigiKey product page |
-| [DigiKey Search API](#digikey-search-api) | `/v2/digikey/search` | 200 | Search DigiKey country sites by keyword or result/filter URL. Returns category branches or product listings with pagination via browser rendering. |
+| [DigiKey Product API](#digikey-product-api) | `/v2/digikey/product` | 200 | DigiKey product API |
+| [DigiKey Search API](#digikey-search-api) | `/v2/digikey/search` | 200 | DigiKey search API |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## DigiKey Product API
 
-Get a DigiKey product page: part numbers, manufacturer, price tiers, stock, images, datasheet and specs via browser rendering.
+DigiKey product API: get a DigiKey product page with part numbers, manufacturer, price tiers, stock, images, datasheet and specifications.
 
 `GET | POST https://api.piloterr.com/v2/digikey/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -213,7 +213,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## DigiKey Search API
 
-Search DigiKey country sites by keyword or result/filter URL. Returns category branches or product listings with pagination via browser rendering.
+DigiKey search API: search DigiKey sites in over 40 countries by keyword or filter URL, with category branches or product listings and pagination.
 
 `GET | POST https://api.piloterr.com/v2/digikey/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
